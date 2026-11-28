@@ -16,6 +16,13 @@ objetivo de um instrumento sólido, limpo e preciso."*
 
 ## §0 — A DECISÃO, e ela inverteu-se a meio da pesquisa
 
+> 🔴 **REABERTA a 2026-11-28.** O dB confirmou que a direcção em vigor é a
+> **placa própria com STM32**, não Seed3 com carrier. O que se segue neste §0
+> fica como **registo da decisão de 2026-09-29 e das contas que a sustentaram**
+> (custo, respins, ponto de equilíbrio), que continuam válidas como contas. A
+> pesquisa dos §1 em diante (memória, erratas, ruído) **continua a valer** e é
+> a base da placa nova. Ver [ppc/009](009-classificador-e-microsd.md).
+
 > **Não se faz placa própria agora.** Faz-se **caixa e carrier novas,
 > mecânica-primeiro, com um Daisy Seed3** — e mede-se.
 
