@@ -12,9 +12,8 @@
 >    (memória, erratas, ruído); só a decisão do §0 mudou.
 > 2. **O microSD entra no planeamento** da placa nova.
 >
-> ⚠️ **A peça ainda NÃO está escolhida.** Este documento usa o **STM32H7R3**
-> como hipótese de trabalho porque é o candidato do 008 §1. Se a peça for
-> outra, o §3 (pinos) refaz-se; o resto mantém-se.
+> **Peça escolhida pelo dB a 2026-11-28: STM32H7R3** (o candidato do 008 §1).
+> As três decisões estão no §7.
 
 ---
 
@@ -181,8 +180,18 @@ despejo da caixa-preta.
    > SDMMC1 é da pinagem da Daisy **de memória**: conferir na ficha da Seed.
 5. **Só depois:** soquete e ESD pelo `/bom`, fenda na caixa, cobre.
 
-## §7 — Decisões em aberto, que são do dB
+## §7 — Decisões do dB (2026-11-28)
 
-- **Qual STM32.**
-- **Corpus em RAM ou streaming**, e portanto quanta memória externa.
-- **Onde fica a fenda** do cartão na caixa.
+As três estavam em aberto na primeira versão deste documento; o dB fechou-as
+no mesmo dia.
+
+| decisão | escolha | o que isso obriga |
+|---|---|---|
+| **Qual STM32** | **STM32H7R3** | memória externa (só 620 KB internos); mapa de pinos SDMMC + XSPI + SAI no CubeMX (§3) |
+| **Corpus** | **carregado na RAM** na troca de preset, sem streaming | o tamanho do corpus é o da memória externa (§4); o cartão fica parado enquanto se toca |
+| **Fenda do cartão** | **traseira, junto aos jacks** | o soquete vai para a borda traseira da placa; entra na montagem 3D como abertura da caixa (ppc/007) |
+
+⚠️ **Continua por verificar** tudo o que o §3 marca: a peça está escolhida, o
+mapa de pinos e a ficha da ST ainda não foram abertos. E a fenda na traseira
+põe o soquete ao pé dos jacks: **conferir a distância ao pré-amp e às entradas
+de alta impedância** antes de fixar a posição (§3, ruído).
